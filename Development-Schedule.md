@@ -16,10 +16,10 @@ gantt
     axisFormat %m-%d
 
     section pipex
-        Research        :a, 2024-6-23,  3d
-        Specification   :b, after a,    3d
-        Design          :c, after b,    3d
-        Todo            :d, after c,    3d
+        Research        :done, a, 2024-6-23,  3d
+        Specification   :done, b, after a,    3d
+        Design          :done, c, after b,    3d
+        Todo            :done, d, after c,    3d
         Implements      :e, after d,    3d
         Test            :f, after e,    3d
 ```
