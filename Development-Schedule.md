@@ -3,7 +3,7 @@
 
 * [Research](https://github.com/PalmNeko/pipex/issues/1)
 * [Specification](https://github.com/PalmNeko/pipex/issues/2)
-* [Design]()
+* [Design](https://github.com/PalmNeko/pipex/issues/3)
 * [Todo]()
 * [Implements]()
 * [Tests]()
