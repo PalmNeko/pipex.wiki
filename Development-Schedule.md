@@ -4,9 +4,10 @@
 * [Research](https://github.com/PalmNeko/pipex/issues/1)
 * [Specification](https://github.com/PalmNeko/pipex/issues/2)
 * [Design](https://github.com/PalmNeko/pipex/issues/3)
-* [Todo]()
-* [Implements]()
-* [Tests]()
+* [Todo](https://github.com/PalmNeko/pipex/issues/4)
+* [Implements](https://github.com/PalmNeko/pipex/issues/5)
+* [Tests](https://github.com/PalmNeko/pipex/issues/6)
+* [Chek](https://github.com/PalmNeko/pipex/issues/7)
 
 ```mermaid
 gantt
