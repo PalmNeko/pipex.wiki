@@ -20,8 +20,8 @@ gantt
         Specification   :done, b, after a,    3d
         Design          :done, c, after b,    3d
         Todo            :done, d, after c,    3d
-        Implements      :e, after d,    3d
-        Test            :f, after e,    3d
+        Implements      :done, e, after d,    3d
+        Test            :done, f, after e,    3d
 ```
 
 should reviewed after tests.
